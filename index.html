@@ -14,18 +14,28 @@
     <script type="module" src="js/main.js" defer></script>
   </head>
   <body>
-    <h1>github repo search</h1>
-    <main>
-      <section>
+
+    <header class="header">
+         <h1 id="heading">GitHub Repo Search</h1>
+    </header>
+     <main class="container">
+
+      <!-- Heading -->
+     
+
+      <!-- Search Section -->
+      <div class="search-box">
         <input
           type="text"
           id="searchInput"
           placeholder="Search repositories..."
         />
         <button id="searchBtn">Search</button>
+      </div>
 
-        <div id="results"></div>
-      </section>
+      <!-- Results -->
+      <div id="results"></div>
+
     </main>
   </body>
 </html>

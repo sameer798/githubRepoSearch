@@ -1,3 +1,172 @@
 *{
-    font-family: "Roboto", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    background-color: #4f3d6c;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  background: #b5b1b1;
+}
+
+
+.container {
+  max-width: 900px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+
+  
+  /* gap: 10px; */
+  margin-bottom: 30px;
+}
+
+/* Input */
+#searchInput {
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+   border: 1px solid #fff;
+   border-left: 0;
+  padding: 10px;
+  width: 250px;
+  outline: none;
+}
+
+/* Button */
+#searchBtn {
+     border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    border: 1px solid #fff;
+  border-right: 0;
+  padding: 10px 15px;
+  outline: none;
+  cursor: pointer;
+}
+
+#results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+  max-width: 900px;
+  margin: 20px auto;
+}
+
+
+#heading  {
+    background-image: linear-gradient(rgb(50, 184, 164), rgb(160, 41, 63));
+    color: transparent;
+    background-clip: text;
+    margin-bottom: 20px;
+}
+
+
+.repo {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  background: #fff;
+}
+
+.repo-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.repo-header img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.owner {
+  font-size: 12px;
+  color: gray;
+}
+
+.desc {
+  margin: 10px 0;
+}
+
+
+
+.repo {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  background: #fff;
+}
+
+.repo-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.repo-header img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.owner {
+  font-size: 12px;
+  color: gray;
+}
+
+.desc {
+  margin: 10px 0;
+}
+
+.repo-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.repo:hover {
+  transform: translateY(-4px);
+  transition: 0.2s;
+}
+
+.repo a {
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.repo-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* utils */
+
+#searchInput.input_error{
+  border: 2px solid red;
 }
